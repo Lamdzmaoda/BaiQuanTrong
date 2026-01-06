@@ -1,0 +1,16 @@
+:root{ --panel:#0b1220e6; --border:#ffffff33; }
+*{box-sizing:border-box}
+body{ margin:0; background:#0b1023; color:#e2e8f0; font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif; }
+.wrap{ display:grid; place-items:center; min-height:100vh; padding:20px }
+canvas{ background:#0a0f1a; border-radius:16px; box-shadow:0 20px 60px #0008; image-rendering:pixelated; max-width:100%; height:auto }
+.hud{ position:fixed; top:12px; left:12px; display:flex; gap:8px; flex-wrap:wrap }
+.chip{ background:#0007; border:1px solid var(--border); border-radius:999px; padding:6px 12px; font-weight:700; display:flex; gap:8px; align-items:center }
+.chip.hearts img{ width:18px; height:16px }
+.corner{ position:fixed; top:12px; right:12px; display:flex; gap:8px }
+button{ padding:8px 12px; border-radius:10px; border:1px solid var(--border); background:#ffffff12; color:#e2e8f0; cursor:pointer }
+button:hover{ background:#ffffff22 }
+.audio-panel{ position:fixed; bottom:12px; left:12px; display:flex; gap:10px; align-items:center; background:#0007; border:1px solid var(--border); border-radius:12px; padding:6px 10px }
+.overlay{ position:fixed; inset:0; display:none; place-items:center; background:#0009; backdrop-filter:blur(2px) }
+.panel{ width:min(640px,92vw); background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:20px }
+.choices{ display:grid; gap:10px; margin-top:12px }
+kbd{background:#111;padding:2px 6px;border-radius:6px;border:1px solid #333}

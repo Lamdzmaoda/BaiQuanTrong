@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dino Runner — FULL Combined + New Obstacles</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hud">
+    <div class="chip">Điểm: <span id="score">0</span></div>
+    <div class="chip">Tốc độ: <span id="speed">1.0x</span></div>
+    <div class="chip">Câu còn: <span id="qleft">8</span></div>
+    <div class="chip">Gợi ý: <span id="hint">________</span></div>
+    <div class="chip hearts"><img src="assets/heart.png" alt="♥"> <span id="lives">36</span></div>
+  </div>
+
+  <div class="corner">
+    <button id="btnStart">Start</button>
+    <button id="btnPause">Pause</button>
+    <button id="btnRestart">Restart</button>
+  </div>
+
+  <div class="audio-panel">
+    <button id="toggleMute" title="Bật/tắt âm">🔊</button>
+    <label>Vol <input id="vol" type="range" min="0" max="1" step="0.01" value="0.6" /></label>
+    <label>BGM <input id="bgm" type="checkbox" checked /></label>
+  </div>
+
+  <div class="wrap">
+    <canvas id="game" width="960" height="420"></canvas>
+  </div>
+
+  <div id="overlayStart" class="overlay" style="display:grid">
+    <div class="panel">
+      <h1>🦖 Dino Quiz Runner</h1>
+      <p>Nhảy/cúi để né. Nhặt ô ? để trả lời. Ghép <b>INTERNET</b>. Sai mất 1 mạng (36 mạng).</p>
+      <ul><li>Nhảy: <kbd>W</kbd>/<kbd>Space</kbd> • Cúi: <kbd>S</kbd> • Trả lời: <kbd>A/B/C/D</kbd></li></ul>
+      <button id="startPlay">Chơi ngay</button>
+    </div>
+  </div>
+
+  <div id="overlayQuiz" class="overlay">
+    <div class="panel">
+      <h2 id="qTitle">Câu hỏi</h2>
+      <p id="qBody">...</p>
+      <div id="qChoices" class="choices"></div>
+    </div>
+  </div>
+
+  <div id="overlayGameOver" class="overlay">
+    <div class="panel">
+      <h2>💀 Game Over</h2>
+      <p id="finalText"></p>
+      <button id="playAgain">Chơi lại</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
